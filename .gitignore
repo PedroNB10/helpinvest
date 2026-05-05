@@ -1,0 +1,31 @@
+# env
+.env
+.env.local
+.env.*.local
+
+# deps
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# build
+.next/
+dist/
+build/
+
+# Prisma
+*.db
+*.db-journal
+
+# OS
+.DS_Store
+Thumbs.db
+
+# playwright
+/test-results/
+/playwright-report/
+
+# auth tokens
+token.json
